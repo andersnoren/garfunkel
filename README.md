@@ -1,5 +1,14 @@
 # Garfunkel
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/garfunkel?label=WordPress.org)](https://wordpress.org/themes/garfunkel/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/garfunkel)](https://wordpress.org/themes/garfunkel/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/garfunkel)](https://wordpress.org/support/theme/garfunkel/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.4+](https://img.shields.io/badge/PHP-5.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-garfunkel.andersnoren.se-1f1f1f)](https://garfunkel.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=garfunkel)
+
 Garfunkel is a stylish and responsive Pinterest-style theme with Masonry layout. It features a responsive and retina-ready design, support for six post formats, Block Editor support, widgets for recent posts and recent comments with thumbnails and avatars, an archive page template, a full-width page template, Jetpack Infinite Scroll support, and editor styles for both the Block Editor and the Classic Editor.
 
 ![Garfunkel](https://github.com/andersnoren/garfunkel/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Garfunkel is a stylish and responsive Pinterest-style theme with Masonry layout.
 You can download the latest stable release of Garfunkel [from WordPress.org](https://wordpress.org/themes/garfunkel/).
 
 ## Installing Garfunkel
-1. Download the latest stable version of Garfunkel through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Garfunkel”. You can also download it from [WordPress.org](https://wordpress.org/themes/garfunkel/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
